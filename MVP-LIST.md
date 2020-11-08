@@ -1,0 +1,46 @@
+Triller, a trello clone is a collaboration tool for teams working towards a common goal.  Triller allows teams to work effectively and efficiently.  Providing easy visualization of what is being worked on, who is working on what and where you currently are in a process.  
+
+
+
+1. Hosting on Heroku -11/16/20
+
+
+2. Implement new accounts creation, login and guess demo - 11/17/20(2 days)
+
+* New users can sign up for access to site
+* Users can utilize a demo allowing access to site once signed up
+* Only logged users will be allowed to utilize features
+
+3. Teams - 11/19/20 (2 days)
+
+* Logged in users can create teams to work on boards/projects
+* Logged in users can invite others to join team to work with them
+* Logged in users can add existing users not currently on another team to team.
+* Logged in users can add members to team by email or invitation link
+* Logged in users can edit existing team settings
+
+4. Boards - 11/21/20 (2days)
+* Logged in team members can create boards/projects to take on
+* Logged in team members can edit board settings and features
+
+5. Lists/Cards - 11/23/20 (2days)
+* Logged in users can create to-do lists (short term project goals) 
+* Logged in users can create cards(tasks supporting to do list)
+* Logged in users can set and edit due dates of list/cards
+
+6. Calendar 11/25/20 (1 day)
+* Logged in user can view calendar displaying due dates
+* Logged in user can add a card to any day of calendar
+
+7. Activity Log / Dashboard (1 day)
+* Logged in user can view a full history of team project from dashboard
+* Logged in user can view all cards for a board
+* Logged in user can edit presentation settings
+
+
+
+
+
+
+
+
