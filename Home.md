@@ -1,6 +1,6 @@
 Welcome to the triller wiki!
 
-Triller is a mock version of Trello
+Triller, a trello clone is a collaboration tool for teams working towards a common goal. Triller allows teams to work effectively and efficiently. Providing easy visualization of what is being worked on, who is working on what and where you currently are in a process.
 
 [MVP LIST](https://github.com/indierusky/triller/wiki/MVP-LIST)
 
