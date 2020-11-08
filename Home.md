@@ -2,6 +2,6 @@ Welcome to the triller wiki!
 
 Triller is a mock version of Trello
 
-MVP LIST 
+[MVP LIST](https://github.com/indierusky/triller/wiki/MVP-LIST)
 
 SCHEMA
