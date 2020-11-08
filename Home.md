@@ -4,4 +4,4 @@ Triller is a mock version of Trello
 
 [MVP LIST](https://github.com/indierusky/triller/wiki/MVP-LIST)
 
-SCHEMA
+[SCHEMA](https://github.com/indierusky/triller/wiki/SCHEMA)
