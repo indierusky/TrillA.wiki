@@ -1,3 +1,0 @@
-MVP LIST
-
-SCHEMA
