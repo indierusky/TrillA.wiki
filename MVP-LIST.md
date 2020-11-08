@@ -32,7 +32,7 @@ Triller, a trello clone is a collaboration tool for teams working towards a comm
 * Logged in user can view calendar displaying due dates
 * Logged in user can add a card to any day of calendar
 
-7. Activity Log / Dashboard (1 day)
+7. Activity Log / Dashboard- 11/26/20 (1 day)
 * Logged in user can view a full history of team project from dashboard
 * Logged in user can view all cards for a board
 * Logged in user can edit presentation settings
