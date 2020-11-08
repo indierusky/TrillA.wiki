@@ -27,6 +27,7 @@ Triller, a trello clone is a collaboration tool for teams working towards a comm
 * Logged in users can create to-do lists (short term project goals) 
 * Logged in users can create cards(tasks supporting to do list)
 * Logged in users can set and edit due dates of list/cards
+* Logged in user can change the order of list
 
 6. Calendar 11/25/20 (1 day)
 * Logged in user can view calendar displaying due dates
