@@ -22,6 +22,8 @@ Triller, a trello clone is a collaboration tool for teams working towards a comm
 4. Boards - 11/21/20 (2days)
 * Logged in team members can create boards/projects to take on
 * Logged in team members can edit board settings and features
+* Page is created for board upon user creating board.
+* Logged in user who is a team member has access to boards page.
 
 5. Lists/Cards - 11/23/20 (2days)
 * Logged in users can create to-do lists (short term project goals) 
