@@ -15,7 +15,7 @@ Triller, a trello clone is a collaboration tool for teams working towards a comm
 
 * Logged in users can create teams to work on boards/projects
 * Logged in users can invite others to join team to work with them
-* Logged in users can add existing user who is not currently on a team by invitation.
+* Logged in users can add existing user who is not currently on a team with button.
 * Logged in users can add members already on a team by email 
 * Logged in users can edit existing team settings
 
