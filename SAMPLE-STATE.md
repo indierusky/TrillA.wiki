@@ -74,7 +74,7 @@ Lists:
         description: "Finish full stack project so that you can impress employers and complete app academy curriculum."
         due_date: 11/26/20
         status: doing,
-        team_id: 1,
+        team_id: 2,
         
       },
       2: {
