@@ -8,7 +8,8 @@
 Cards: 
 {
      
- 1: {
+       1: {
+       
         id: 1,
         task: "Make MVP List",
         due_date: 11/09/20
@@ -17,6 +18,7 @@ Cards:
         board_id: 1,
         
       },
+
       2: {
        id: 2,
        task: "Create initial design Scheme",
