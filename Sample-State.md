@@ -1,6 +1,8 @@
-{
-  entities: {
-    Cards: {
+   {
+    entities:
+ {
+       
+Cards: {
       1: {
         id: 1,
         task: "Make MVP List",
@@ -37,6 +39,7 @@
         board_id: 2,
         
       },
+
 Lists: {
       1: {
         id: 1,
