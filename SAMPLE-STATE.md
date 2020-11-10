@@ -145,9 +145,12 @@ Teams: {
   },
 
 
-ui: {
-        loading: true/false,
-        modal: true/false
+ui: 
+   {
+
+       loading: true/false,
+       modal: true/false
+
     },
 
 
