@@ -88,7 +88,7 @@ Lists:
       },
       
       
-    users: {
+    Users: {
       1: {
         id: 1,
         email: "indierusky@gmail.com",
@@ -100,6 +100,25 @@ Lists:
         email: "aaronjrobinson@hotmail.com",
         password_digest: "fakjfklaaf" 
         session_token: "eiurouro"    
+      }
+    },
+  },
+
+
+
+Teams: {
+
+      1: {
+        id: 1,
+        name: "Dream Team",
+        type: "Business" 
+             
+      },
+
+      2: {
+        id: 2,
+        name: "App academy students",
+        type: "Educational"     
       }
     },
   },
