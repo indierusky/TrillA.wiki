@@ -47,6 +47,25 @@ Cards:
         
       },
 
+      5: {
+       id: 5,
+       task: "Invite my advisor Valerie Whitehouse to join project for advisement",
+       due_date: 11/21/20
+       status: Scheduled,
+       list_id: 1,
+       board_id: 1,
+        
+       },
+       
+       6: {
+       id: 6,
+       task: "Make Changes Valerie suggest",
+       due_date: 11/22/20
+       status: Scheduled,
+       list_id: 1,
+       board_id: 1,
+        
+       },
 Lists: 
 {
 
@@ -71,7 +90,7 @@ Lists:
 
       1: {
         id: 1,
-        title: "Complete Full Stack Project",
+        title: "Submit complete Full Stack Project",
         description: "Finish full stack project so that you can impress employers and complete app academy curriculum."
         due_date: 11/26/20
         status: doing,
