@@ -1,7 +1,10 @@
    {
+
     entities:
+
  {
-       
+      
+ 
 Cards: {
       1: {
         id: 1,
@@ -40,7 +43,9 @@ Cards: {
         
       },
 
-Lists: {
+Lists: 
+{
+
       1: {
         id: 1,
         task: "Create Rough Draft of Full Stack Project",
