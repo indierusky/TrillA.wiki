@@ -104,9 +104,12 @@ Lists:
     },
   },
   
-  errors: {
+  errors:
+ {
     login: ["Incorrect username and or Password"],
     Cards: ["Due date cannot be in the past"],
   },
+
   session: { currentUserId: 2 }
+
 }
