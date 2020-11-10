@@ -5,8 +5,10 @@
  {
       
  
-Cards: {
-      1: {
+Cards: 
+{
+     
+ 1: {
         id: 1,
         task: "Make MVP List",
         due_date: 11/09/20
