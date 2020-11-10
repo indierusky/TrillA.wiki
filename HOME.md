@@ -5,4 +5,5 @@ Triller, a trello clone is a collaboration tool for teams working towards a comm
 [MVP LIST](https://github.com/indierusky/triller/wiki/MVP-LIST)
 
 [SCHEMA](https://github.com/indierusky/triller/wiki/SCHEMA)
+
 [SAMPLE STATE](https://github.com/indierusky/triller/wiki/Sample-State)
