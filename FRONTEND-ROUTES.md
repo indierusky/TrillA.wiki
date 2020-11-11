@@ -8,22 +8,22 @@ Splash
 * New-SessionForm
 * /login
 * SessionForm
-* users/boards (on success)
+* api/users/boards (on success)
 *  BoardIndex 
-*   users/boards/:boardID/new
+*   api/users/boards/:boardID/new
      BoardsForm(New/ Edit Board)
 *     BoardItem
 *      ListIndex
          ListForm (New/Edit List)
-*          users/boards/:board_Id/:list_id/new
+*          api/users/boards/:board_Id/:list_id/new
 *           ListItem
 *              ListForm (New/Edit List)
-*                users/boards/:board_Id/:list_id/edit
+*                api/users/boards/:board_Id/:list_id/edit
 *                  CardIndex 
-*                     users/boards/:board_Id/:list_id/:card_id/new
+*                     api/users/boards/:board_Id/:list_id/:card_id/new
 *                        CardItem
 *                           CardForm (New/Edit Card)
-*                                users/boards/:board_Id/:list_id/:card_id/edit
+*                                api/users/boards/:board_Id/:list_id/:card_id/edit
 *                                   users/calendar
 *                                       CalendarItem
 *                                           CardForm (New/Edit Card) (user can add card to any day on calendar). 
