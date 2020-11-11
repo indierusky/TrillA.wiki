@@ -2,11 +2,13 @@
 
             *** SESSION **
     *  POST     /api/session/new    Sign In                                                         
-*      DELETE  /api/session         Sign Out                                                              
+*      DELETE  /api/session         Sign Out 
+                                                             
 
            **    USERS **
            **GET    /api/users/new**
            **DELETE /api/users/:id**
+
 
   _**_** **           CARDS****_**_
 
@@ -19,6 +21,7 @@ _**_****GET      /api/boards/:board_id/lists/:list_id/cards/new                 
 _**_****GET      /api/boards/:board_id/lists/:list_id/cards/:id/edit                           ****_**_
 
 
+
 _**_****PATCH    /api/boards/:board_id/lists/:list_id/cards/:id                                                    ****_**_
 
 
@@ -29,31 +32,32 @@ _**_****DELETE   /api/boards/:board_id/lists/:list_id/cards/:id       **    **_*
                     
                                    
 
-                                  BOARDS
+                      _ LISTS_
 
-      _ POST   /api/boards/:board_id/lists _
-                                                  
-       _GET    /api/boards/:board_id/lists/new  _
-                                            
-       _GET    /api/boards/:board_id/lists/:id/edit  _
-                                        
-       _PATCH  /api/boards/:board_id/lists/:id_
-                                          
-       _PUT    /api/boards/:board_id/lists/:id _
-                                          
-       _DELETE /api/boards/:board_id/lists/:id _
-        
+* *       _ POST   /api/boards/:board_id/lists _
+* *                                                   
+* *        _GET    /api/boards/:board_id/lists/new  _
+* *                                             
+* *        _GET    /api/boards/:board_id/lists/:id/edit  _
+* *                                         
+* *        _PATCH  /api/boards/:board_id/lists/:id_
+* *                                           
+* *        _PUT    /api/boards/:board_id/lists/:id _
+* *                                           
+* *        _DELETE /api/boards/:board_id/lists/:id _
+* *         
 
-                                     
-       _**POST   /api/boards **_
-                                                                 
-       _**GET    /api/boards/new**_
-                                                     
-       _**GET    /api/boards/:id/edit**_
-                                                          
-       _**PATCH  /api/boards/:id**_
 
-       _**PUT    /api/boards/:id**_
-                                                               
-       _**DELETE /api/boards/:id                                                          **_
-                    
+       * *          _BOARDS    _                  
+* *         _**POST   /api/boards **_
+* *                                                                  
+* *         _**GET    /api/boards/new**_
+* *                                                      
+* *         _**GET    /api/boards/:id/edit**_
+* *                                                           
+* *         _**PATCH  /api/boards/:id**_
+
+* *        _**PUT    /api/boards/:id**_
+* *                                                                 
+* *        _**DELETE /api/boards/:id                                                          **_
+* *                     
