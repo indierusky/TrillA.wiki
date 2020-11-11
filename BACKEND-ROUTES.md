@@ -8,19 +8,19 @@ Next week it will be done!
 
  ** HTML  /static_pages Controller #root**
 
-            *** SESSION **
+            *** SESSION **. (routes for signing in and out)
     *  POST     /api/session/new    Sign In  
                                                        
 *      DELETE  /api/session         Sign Out 
                                                              
 
-                **USERS **
+                **USERS **. (routes to create or delete account)
            **GET    /api/users/new**
 
            **DELETE /api/users/:id**
 
 
-                              ___CARDS___
+                              ___CARDS___ (routes for creating, editing or deleting a card on a list)
 
 * * ___POST        /api/boards/:board_id/lists/:list_id/cards****_**__
 
@@ -43,7 +43,7 @@ Next week it will be done!
                     
                                    
 
-                      _ LISTS_
+                      _ LISTS_ (routes for creating, editing or deleting a list on a board)
 
 * *       _ POST   /api/boards/:board_id/lists_
 * *                                                   
@@ -54,10 +54,10 @@ Next week it will be done!
 * *        _PUT    /api/boards/:board_id/lists/:id _
 * *                                           
 * *        _DELETE /api/boards/:board_id/lists/:id _
-* *         
+        
 
 
-                   _BOARDS_                  
+                   _BOARDS_   (routes for creating, editing or deleting a board)                
 * *         _**POST   /api/boards **_
 * *                                                                  
 * *         _**GET    /api/boards/new**_
