@@ -8,24 +8,24 @@
            **GET    /api/users/new**
            **DELETE /api/users/:id**
 
-   **           CARDS**
+  ** **           CARDS****
 
-**POST     /api/boards/:board_id/lists/:list_id/cards                                  **
-
-
-**GET      /api/boards/:board_id/lists/:list_id/cards/new                              **
+****POST     /api/boards/:board_id/lists/:list_id/cards                                  ****
 
 
-**GET      /api/boards/:board_id/lists/:list_id/cards/:id/edit                           **
+****GET      /api/boards/:board_id/lists/:list_id/cards/new                              ****
 
 
-**PATCH    /api/boards/:board_id/lists/:list_id/cards/:id                                                    **
+****GET      /api/boards/:board_id/lists/:list_id/cards/:id/edit                           ****
 
 
-**PUT      /api/boards/:board_id/lists/:list_id/cards/:id                            **
+****PATCH    /api/boards/:board_id/lists/:list_id/cards/:id                                                    ****
 
 
-**DELETE   /api/boards/:board_id/lists/:list_id/cards/:id       **    
+****PUT      /api/boards/:board_id/lists/:list_id/cards/:id                            ****
+
+
+****DELETE   /api/boards/:board_id/lists/:list_id/cards/:id       **    **
                     
 
 
