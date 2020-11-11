@@ -1,4 +1,9 @@
-    ** HTML  /static_pages Controller #root**
+          this page is currently under construction   (lol! throwback) please bear with me as I have a lot of studying to do.
+
+          Next week it will be done!
+
+
+ ** HTML  /static_pages Controller #root**
 
             *** SESSION **
     *  POST     /api/session/new    Sign In                                                         
