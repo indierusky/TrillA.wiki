@@ -15,15 +15,15 @@ Splash
 *     BoardItem
 *      ListIndex
          ListForm (New/Edit List)
-*          /users/boards/:board_Id/:list_id/new
+*          /users/boards/:board_Id/lists/:list_id/new
 *           ListItem
 *              ListForm (New/Edit List)
-*                /users/boards/:board_Id/:list_id/edit
+*                /users/boards/:board_Id/lists/:list_id/edit
 *                  CardIndex 
-*                     /users/boards/:board_Id/:list_id/:card_id/new
+*                     /users/boards/:board_Id/lists/:list_id/cards/:card_id/new
 *                        CardItem
 *                           CardForm (New/Edit Card)
-*                                /users/boards/:board_Id/:list_id/:card_id/edit
+*                                /users/boards/:board_Id/lists/:list_id/cards/:card_id/edit
 *                                   users/calendar
 *                                       CalendarItem
 *                                           CardForm (New/Edit Card) (user can add card to any day on calendar). 
