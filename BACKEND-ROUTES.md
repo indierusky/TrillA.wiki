@@ -15,20 +15,26 @@
 _**_****POST     /api/boards/:board_id/lists/:list_id/cards                                  ****_**_
 
 
+
 _**_****GET      /api/boards/:board_id/lists/:list_id/cards/new                              ****_**_
+
 
 
 _**_****GET      /api/boards/:board_id/lists/:list_id/cards/:id/edit                           ****_**_
 
 
 
+
 _**_****PATCH    /api/boards/:board_id/lists/:list_id/cards/:id                                                    ****_**_
+
 
 
 _**_****PUT      /api/boards/:board_id/lists/:list_id/cards/:id                            ****_**_
 
 
+
 _**_****DELETE   /api/boards/:board_id/lists/:list_id/cards/:id       **    **_**_
+
                     
                                    
 
