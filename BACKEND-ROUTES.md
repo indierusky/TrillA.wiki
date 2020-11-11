@@ -14,7 +14,7 @@ Next week it will be done!
 *      DELETE  /api/session         Sign Out 
                                                              
 
-               **    USERS **
+                **USERS **
            **GET    /api/users/new**
 
            **DELETE /api/users/:id**
@@ -57,7 +57,7 @@ Next week it will be done!
 * *         
 
 
-       * *          _BOARDS    _                  
+                   _BOARDS_                  
 * *         _**POST   /api/boards **_
 * *                                                                  
 * *         _**GET    /api/boards/new**_
@@ -70,4 +70,4 @@ Next week it will be done!
 * *                                                                 
 * *        _**DELETE /api/boards/:id**_
 * *                     
-***
+
