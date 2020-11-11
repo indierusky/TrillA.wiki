@@ -10,10 +10,15 @@
 
    **           CARDS**
 **POST   /api/boards/:board_id/lists/:list_id/cards                                  **
+
 **GET    /api/boards/:board_id/lists/:list_id/cards/new                              **
+
 **GET    /api/boards/:board_id/lists/:list_id/cards/:id/edit                           **
+
 **PATCH /api/boards/:board_id/lists/:list_id/cards/:id                                                    **
+
 **PUT    /api/boards/:board_id/lists/:list_id/cards/:id                            **
+
 **DELETE /api/boards/:board_id/lists/:list_id/cards/:id       **                        
 
 
