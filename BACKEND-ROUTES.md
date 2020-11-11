@@ -32,7 +32,7 @@ Next week it will be done!
  
 
 
-* * ___PATCH    /api/boards/:board_id/lists/:list_id/cards/:id****_**__
+* * ___PATCH    /api/boards/:board_id/lists/:list_id/cards/:id/edit****_**__
 
 
 
@@ -51,7 +51,7 @@ Next week it will be done!
 * *                                                   
 * *        _GET    /api/boards/:board_id/lists/new_
 * *                                         
-* *        _PATCH  /api/boards/:board_id/lists/:id_
+* *        _PATCH  /api/boards/:board_id/lists/:id/edit_
 * *                                           
 * *        _PUT    /api/boards/:board_id/lists/:id _
 * *                                           
