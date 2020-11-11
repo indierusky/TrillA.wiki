@@ -9,4 +9,5 @@ TrillA, a trello clone is a collaboration tool for teams working towards a commo
 [SAMPLE STATE](https://github.com/indierusky/triller/wiki/Sample-State)
 
 [BACKEND ROUTES](https://github.com/indierusky/TrillA/wiki/BACKEND-ROUTES)
+FRONTEND ROUTES
 
