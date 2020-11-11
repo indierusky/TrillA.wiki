@@ -14,7 +14,7 @@ Next week it will be done!
 *      DELETE  /api/session         Sign Out 
                                                              
 
-           **    USERS **
+               **    USERS **
            **GET    /api/users/new**
 
            **DELETE /api/users/:id**
@@ -22,23 +22,23 @@ Next week it will be done!
 
                               ___CARDS___
 
-* __**_POST     /api/boards/:board_id/lists/:list_id/cards                                  ****_**__
+* * ___POST        /api/boards/:board_id/lists/:list_id/cards****_**__
 
 
 
-* __**_GET      /api/boards/:board_id/lists/:list_id/cards/new****_**__
+* * ___GET        /api/boards/:board_id/lists/:list_id/cards/new****_**__
+ 
+
+
+* * ___PATCH    /api/boards/:board_id/lists/:list_id/cards/:id****_**__
 
 
 
-* __**_PATCH    /api/boards/:board_id/lists/:list_id/cards/:id****_**__
+* * ___PUT      /api/boards/:board_id/lists/:list_id/cards/:id****_**__
 
 
 
-* __**_PUT      /api/boards/:board_id/lists/:list_id/cards/:id****_**__
-
-
-
-* __**_DELETE   /api/boards/:board_id/lists/:list_id/cards/:id**_**__
+* * ___DELETE   /api/boards/:board_id/lists/:list_id/cards/:id**_**__
 
                     
                                    
