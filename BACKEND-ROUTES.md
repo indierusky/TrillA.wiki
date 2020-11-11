@@ -27,18 +27,33 @@ _**_****PUT      /api/boards/:board_id/lists/:list_id/cards/:id                 
 
 _**_****DELETE   /api/boards/:board_id/lists/:list_id/cards/:id       **    **_**_
                     
+                                   
 
+                                  BOARDS
 
-          api_board_lists POST   /api/boards/:board_id/lists(.:format)                                                    api/lists#create
-       new_api_board_list GET    /api/boards/:board_id/lists/new(.:format)                                                api/lists#new
-      edit_api_board_list GET    /api/boards/:board_id/lists/:id/edit(.:format)                                           api/lists#edit
-           api_board_list PATCH  /api/boards/:board_id/lists/:id(.:format)                                                api/lists#update
-                          PUT    /api/boards/:board_id/lists/:id(.:format)                                                api/lists#update
-                          DELETE /api/boards/:board_id/lists/:id(.:format)                                                api/lists#destroy
-               api_boards POST   /api/boards(.:format)                                                                    api/boards#create
-            new_api_board GET    /api/boards/new(.:format)                                                                api/boards#new
-           edit_api_board GET    /api/boards/:id/edit(.:format)                                                           api/boards#edit
-                api_board PATCH  /api/boards/:id(.:format)                                                                api/boards#update
-                          PUT    /api/boards/:id(.:format)                                                                api/boards#update
-                          DELETE /api/boards/:id(.:format)                                                                api/boards#destroy
+      _ POST   /api/boards/:board_id/lists _
+                                                  
+       _GET    /api/boards/:board_id/lists/new  _
+                                            
+       _GET    /api/boards/:board_id/lists/:id/edit  _
+                                        
+       _PATCH  /api/boards/:board_id/lists/:id_
+                                          
+       _PUT    /api/boards/:board_id/lists/:id _
+                                          
+       _DELETE /api/boards/:board_id/lists/:id _
+        
+
+                                     
+       _**POST   /api/boards **_
+                                                                 
+       _**GET    /api/boards/new**_
+                                                     
+       _**GET    /api/boards/:id/edit**_
+                                                          
+       _**PATCH  /api/boards/:id**_
+
+       _**PUT    /api/boards/:id**_
+                                                               
+       _**DELETE /api/boards/:id                                                          **_
                     
