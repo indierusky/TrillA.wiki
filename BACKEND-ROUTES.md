@@ -1,5 +1,7 @@
           this page is currently under construction   (lol! throwback) please bear with me as 
-                        I have a lot of studying to do.
+                        I have a lot of studying to do. My apologies but this text editor is so 
+                        frustrating and I have a test to prepare for.  I will have this sparkling next week.
+                        please bear with me.
 
                            
 ***
