@@ -20,25 +20,25 @@ Next week it will be done!
            **DELETE /api/users/:id**
 
 
- * _ _**_** **           CARDS****_**__
+                              ___CARDS___
 
-* __**_****POST     /api/boards/:board_id/lists/:list_id/cards                                  ****_**__
-
-
-
-* __**_****GET      /api/boards/:board_id/lists/:list_id/cards/new****_**__
+* __**_POST     /api/boards/:board_id/lists/:list_id/cards                                  ****_**__
 
 
 
-* __**_****PATCH    /api/boards/:board_id/lists/:list_id/cards/:id****_**__
+* __**_GET      /api/boards/:board_id/lists/:list_id/cards/new****_**__
 
 
 
-* __**_****PUT      /api/boards/:board_id/lists/:list_id/cards/:id****_**__
+* __**_PATCH    /api/boards/:board_id/lists/:list_id/cards/:id****_**__
 
 
 
-* __**_****DELETE   /api/boards/:board_id/lists/:list_id/cards/:id**_**__
+* __**_PUT      /api/boards/:board_id/lists/:list_id/cards/:id****_**__
+
+
+
+* __**_DELETE   /api/boards/:board_id/lists/:list_id/cards/:id**_**__
 
                     
                                    
