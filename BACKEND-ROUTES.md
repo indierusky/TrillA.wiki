@@ -1,6 +1,9 @@
-          this page is currently under construction   (lol! throwback) please bear with me as I have a lot of studying to do.
+          this page is currently under construction   (lol! throwback) please bear with me as 
+                        I have a lot of studying to do.
 
-          Next week it will be done!
+                           
+***
+Next week it will be done!
 
 
  ** HTML  /static_pages Controller #root**
@@ -23,35 +26,28 @@
 
 
 
-* __**_****GET      /api/boards/:board_id/lists/:list_id/cards/new                              ****_**__
+* __**_****GET      /api/boards/:board_id/lists/:list_id/cards/new****_**__
 
 
 
-* __**_****GET      /api/boards/:board_id/lists/:list_id/cards/:id/edit                         ****_**__
+* __**_****PATCH    /api/boards/:board_id/lists/:list_id/cards/:id****_**__
 
 
 
-
-* __**_****PATCH    /api/boards/:board_id/lists/:list_id/cards/:id                               ****_**__
-
-
-
-* __**_****PUT      /api/boards/:board_id/lists/:list_id/cards/:id                            ****_**__
+* __**_****PUT      /api/boards/:board_id/lists/:list_id/cards/:id****_**__
 
 
 
-* __**_****DELETE   /api/boards/:board_id/lists/:list_id/cards/:id       **    **_**__
+* __**_****DELETE   /api/boards/:board_id/lists/:list_id/cards/:id**_**__
 
                     
                                    
 
                       _ LISTS_
 
-* *       _ POST   /api/boards/:board_id/lists _
+* *       _ POST   /api/boards/:board_id/lists_
 * *                                                   
-* *        _GET    /api/boards/:board_id/lists/new  _
-* *                                             
-* *        _GET    /api/boards/:board_id/lists/:id/edit  _
+* *        _GET    /api/boards/:board_id/lists/new_
 * *                                         
 * *        _PATCH  /api/boards/:board_id/lists/:id_
 * *                                           
@@ -72,5 +68,6 @@
 
 * *        _**PUT    /api/boards/:id**_
 * *                                                                 
-* *        _**DELETE /api/boards/:id                                                          **_
+* *        _**DELETE /api/boards/:id**_
 * *                     
+***
