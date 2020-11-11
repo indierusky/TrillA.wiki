@@ -6,12 +6,14 @@
  ** HTML  /static_pages Controller #root**
 
             *** SESSION **
-    *  POST     /api/session/new    Sign In                                                         
+    *  POST     /api/session/new    Sign In  
+                                                       
 *      DELETE  /api/session         Sign Out 
                                                              
 
            **    USERS **
            **GET    /api/users/new**
+
            **DELETE /api/users/:id**
 
 
@@ -25,12 +27,12 @@
 
 
 
-* __**_****GET      /api/boards/:board_id/lists/:list_id/cards/:id/edit                           ****_**__
+* __**_****GET      /api/boards/:board_id/lists/:list_id/cards/:id/edit                         ****_**__
 
 
 
 
-* __**_****PATCH    /api/boards/:board_id/lists/:list_id/cards/:id                                                    ****_**__
+* __**_****PATCH    /api/boards/:board_id/lists/:list_id/cards/:id                               ****_**__
 
 
 
