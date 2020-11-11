@@ -10,30 +10,30 @@
            **DELETE /api/users/:id**
 
 
-  _**_** **           CARDS****_**_
+ * _ _**_** **           CARDS****_**__
 
-_**_****POST     /api/boards/:board_id/lists/:list_id/cards                                  ****_**_
-
-
-
-_**_****GET      /api/boards/:board_id/lists/:list_id/cards/new                              ****_**_
+* __**_****POST     /api/boards/:board_id/lists/:list_id/cards                                  ****_**__
 
 
 
-_**_****GET      /api/boards/:board_id/lists/:list_id/cards/:id/edit                           ****_**_
+* __**_****GET      /api/boards/:board_id/lists/:list_id/cards/new                              ****_**__
+
+
+
+* __**_****GET      /api/boards/:board_id/lists/:list_id/cards/:id/edit                           ****_**__
 
 
 
 
-_**_****PATCH    /api/boards/:board_id/lists/:list_id/cards/:id                                                    ****_**_
+* __**_****PATCH    /api/boards/:board_id/lists/:list_id/cards/:id                                                    ****_**__
 
 
 
-_**_****PUT      /api/boards/:board_id/lists/:list_id/cards/:id                            ****_**_
+* __**_****PUT      /api/boards/:board_id/lists/:list_id/cards/:id                            ****_**__
 
 
 
-_**_****DELETE   /api/boards/:board_id/lists/:list_id/cards/:id       **    **_**_
+* __**_****DELETE   /api/boards/:board_id/lists/:list_id/cards/:id       **    **_**__
 
                     
                                    
