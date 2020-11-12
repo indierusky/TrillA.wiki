@@ -5,7 +5,7 @@ Triller, a trello clone is a collaboration tool for teams working towards a comm
 1. Hosting on Heroku -11/16/20
 
 
-2. Implement new accounts creation, login and guess demo - 11/17/20(2 days)
+2. Implement new accounts creation, login and guest demo - 11/17/20(2 days)
 
 * New users can sign up for access to site
 * Users can utilize a demo allowing access to site once signed up
