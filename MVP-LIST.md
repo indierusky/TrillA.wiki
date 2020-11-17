@@ -11,13 +11,11 @@ Triller, a trello clone is a collaboration tool for teams working towards a comm
 * Users can utilize a demo allowing access to site once signed up
 * Only logged in users will be allowed to utilize features
 
-3. Teams - 11/19/20 (1 day)
+3. Comments - 11/19/20 (1 day)
 
-* Logged in users can create teams to work on boards/projects
+* Logged in users can create comments to leave on boards/projects
 * Logged in users can invite others to join team to work with them
-* Logged in users can add existing user who is not currently on a team with button.
-* Logged in users can add members already on a team by email 
-* Logged in users can edit existing team settings
+* Logged in users can leave comment on cards/lists 
 
 4. Boards - 11/20/20 (2days)
 * Logged in team members can create boards/projects to take on
@@ -36,11 +34,10 @@ Triller, a trello clone is a collaboration tool for teams working towards a comm
 * Logged in user can view calendar displaying due dates
 * Logged in user can add a card to any day of calendar
 
-7. Activity Log / Dashboard / Production ReadMe - 11/26/20 (2 days)
-* Logged in user can view a full history of team project from dashboard
-* Logged in user can view all cards for a board
-* Logged in user can edit presentation settings
-
+7.Production ReadMe - 11/26/20 (2 days)
+* Discuss technologies used
+* Delve into core features
+* Create a quality document to support app
 
 
 
