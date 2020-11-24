@@ -58,22 +58,27 @@
 
 
 
-* * ___GET        /api/cards/:id
+
+  * * ___GET        /api/cards/:id
+
 
  
 
 
-* * ___PATCH    /api/cards/:id/edit****_**__
+   * * ___PATCH    /api/cards/:id/edit****_**__
 
 
 
 
-* * ___PUT      /api/cards/:id****_**__
+
+   * * ___PUT      /api/cards/:id****_**__
 
 
 
 
-* * ___DELETE   /api/cards/:id**_**__
+
+   * * ___DELETE   /api/cards/:id**_**__
+
 
 
                     
