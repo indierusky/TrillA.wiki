@@ -5,6 +5,11 @@
   /static_pages Controller #root**
 
             SESSION (routes for signing in and out)
+ POST     /api/session/new    Sign In  
+                                                   
+  DELETE  /api/session         Sign Out 
+
+
       POST     /api/session/new    Sign In  
                                                        
       DELETE  /api/session         Sign Out 
