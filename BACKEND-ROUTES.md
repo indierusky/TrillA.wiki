@@ -25,38 +25,38 @@ Next week it will be done!
 
                               ___CARDS___ (routes for creating, editing or deleting a card on a list)
 
-* * ___POST        /api/boards/:board_id/lists/:list_id/cards****_**__
+* * ___POST        /api/cards
 
 
 
-* * ___GET        /api/boards/:board_id/lists/:list_id/cards/new****_**__
+* * ___GET        /api/cards/:id
  
 
 
-* * ___PATCH    /api/boards/:board_id/lists/:list_id/cards/:id/edit****_**__
+* * ___PATCH    /api/cards/:id/edit****_**__
 
 
 
-* * ___PUT      /api/boards/:board_id/lists/:list_id/cards/:id****_**__
+* * ___PUT      /api/cards/:id****_**__
 
 
 
-* * ___DELETE   /api/boards/:board_id/lists/:list_id/cards/:id**_**__
+* * ___DELETE   /api/cards/:id**_**__
 
                     
                                    
 
                       _ LISTS_ (routes for creating, editing or deleting a list on a board)
 
-* *       _ POST   /api/boards/:board_id/lists_
+* *       _ POST   /api/lists_
 * *                                                   
-* *        _GET    /api/boards/:board_id/lists/new_
+* *        _GET    /api/lists/:id
 * *                                         
-* *        _PATCH  /api/boards/:board_id/lists/:id/edit_
+* *        _PATCH  /api/lists/:id/edit_
 * *                                           
-* *        _PUT    /api/boards/:board_id/lists/:id _
+* *        _PUT    /api/lists/:id _
 * *                                           
-* *        _DELETE /api/boards/:board_id/lists/:id _
+* *        _DELETE /api/lists/:id _
         
 
 
