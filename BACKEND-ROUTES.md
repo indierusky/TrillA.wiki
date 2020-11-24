@@ -59,6 +59,7 @@
 
 
 * * ___GET        /api/cards/:id
+
  
 
 
@@ -66,11 +67,14 @@
 
 
 
+
 * * ___PUT      /api/cards/:id****_**__
 
 
 
+
 * * ___DELETE   /api/cards/:id**_**__
+
 
                     
             
