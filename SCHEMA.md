@@ -1,4 +1,4 @@
-           ___ Boards___
+            Boards
 
 | t.string    "title"       | null: false |
 |---------------------------|-------------|
@@ -11,7 +11,7 @@
 
 
 
-              ___Cards____
+             Cards
 
 |  t.string    	|    task       | null: false 	| 	
 |------------	|--------------	|--------------	|	
@@ -27,7 +27,7 @@
 
 
 
-           ____lists_____
+           Lists
 
 |     t.string "title"          | null: false 	|
 |-------------------------------|-------------	|
@@ -41,7 +41,7 @@
 
 
 
-                    ____Teams____
+                   Teams
 
 
 | column name 	| data type 	|    details               	|
@@ -53,7 +53,7 @@
 
 
 
-                          _Users_
+                       Users
 
 | id              	| integer  	| not null, primary key     	|
 |-----------------	|----------	|---------------------------	|
@@ -65,7 +65,7 @@
 | updated_at      	| datetime 	| not null                  	|
 
 
-                ___Comments____
+                      Comments
 
 |  data type 	|      name     	|                                     	|
 |:----------:	|:-------------:	|:-----------------------------------:	|
